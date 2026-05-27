@@ -28,15 +28,15 @@ export default function About() {
 
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 relative z-10">
         
-        {/* Left Side: Photo and Contact */}
+       
         <div className="md:col-span-5 lg:col-span-4 flex flex-col space-y-4">
-          {/* Photo Placeholder */}
+         
           <div className="border border-cyberBorder bg-cyberCard rounded-md p-2 overflow-hidden relative group">
             <div className="absolute inset-0 scanlines pointer-events-none opacity-50 z-10" />
-            {/* GANTI src DI BAWAH INI DENGAN FOTO ANDA */}
+            
             <div className="aspect-[3/4] bg-cyberBg flex items-center justify-center text-cyberMuted font-mono text-xs border border-cyberBorder overflow-hidden">
               <img 
-                 src="https://via.placeholder.com/400x500/111116/00ff88?text=PHOTO+PLACEHOLDER" 
+                 src="img.png" 
                  alt="Rahmat Hedo Alfikri" 
                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
               />

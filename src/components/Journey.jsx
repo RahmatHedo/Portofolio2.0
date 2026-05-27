@@ -7,15 +7,15 @@ const JOURNEY_DATA = [
     role: "Member Backend Development",
     organization: "GDG on Campus Universitas Sriwijaya",
     date: "Jan 2026 - Present",
-    description: "Membuat 3 projek dan melakukan redesain pada 2 website.",
+    description: "Berkontribusi aktif dalam perancangan dan pengembangan infrastruktur backend. Terlibat langsung dalam implementasi 3 proyek utama serta memimpin proses redesain sistem untuk 2 website guna mengoptimalkan skalabilitas dan performa keseluruhan.",
     icon: <Code2 className="w-5 h-5 text-neonCyan" />
   },
   {
     id: 2,
-    role: "Dinas Human Recruitment",
+    role: "Staff Dinas Human Recruitment",
     organization: "HMIF Universitas Sriwijaya",
     date: "Jan 2025 - Jan 2026",
-    description: "Aktif di dinas Human Recruitment.",
+    description: "Bertanggung jawab dalam proses rekrutmen dan pengembangan kapabilitas sumber daya manusia mahasiswa. Mengelola dan memonitor berbagai program seleksi, orientasi, serta pembinaan anggota himpunan untuk membangun lingkungan kerja kolaboratif.",
     icon: <Briefcase className="w-5 h-5 text-neonGreen" />
   }
 ];

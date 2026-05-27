@@ -6,25 +6,25 @@ export default function Socials() {
   const socials = [
     {
       name: 'GitHub',
-      url: 'https://github.com/rahmathedo', // placeholder
+      url: 'https://github.com/rahmathedo',
       icon: <GithubIcon className="w-5 h-5" />,
       hoverColor: 'hover:text-white hover:border-white hover:shadow-[0_0_15px_rgba(255,255,255,0.4)]',
     },
     {
       name: 'LinkedIn',
-      url: 'https://linkedin.com/in/rahmat-hedo-alfikri', // placeholder
+      url: 'https://linkedin.com/in/rahmat-hedo-alfikri', 
       icon: <LinkedinIcon className="w-5 h-5" />,
       hoverColor: 'hover:text-neonCyan hover:border-neonCyan hover:shadow-[0_0_15px_rgba(0,212,255,0.4)]',
     },
     {
       name: 'Instagram',
-      url: 'https://instagram.com/rahmathedo', // placeholder
+      url: 'https://instagram.com/rhmtdho_', 
       icon: <InstagramIcon className="w-5 h-5" />,
       hoverColor: 'hover:text-neonPink hover:border-neonPink hover:shadow-[0_0_15px_rgba(255,0,255,0.4)]',
     },
     {
       name: 'Email',
-      url: 'mailto:rahmathedo@gmail.com', // placeholder
+      url: 'mailto:rahmathedo@gmail.com', 
       icon: <Mail className="w-5 h-5" />,
       hoverColor: 'hover:text-neonGreen hover:border-neonGreen hover:shadow-[0_0_15px_rgba(0,255,136,0.4)]',
     },

@@ -52,10 +52,10 @@ export default function Footer() {
               <a href="https://github.com/rahmathedo" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
                 <GithubIcon className="w-4 h-4" />
               </a>
-              <a href="https://linkedin.com/in/rahmathedo" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
+              <a href="https://linkedin.com/in/rahmat-hedo-alfikri" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
                 <LinkedinIcon className="w-4 h-4" />
               </a>
-              <a href="https://instagram.com/rahmathedo" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
+              <a href="https://instagram.com/rhmtdho_" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
                 <InstagramIcon className="w-4 h-4" />
               </a>
               <a href="mailto:hedorahmat@gmail.com" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
@@ -70,7 +70,7 @@ export default function Footer() {
         <div className="pt-8 border-t border-cyberBorder flex flex-col md:flex-row items-center justify-between gap-4 font-mono text-[10px] text-cyberMuted">
           <div className="flex items-center gap-2">
             <span className="text-neonGreen">{'<'}</span>
-            © {currentYear} rahmathedo.com | All rights reserved 
+            © {currentYear} rahmathedo.my.id | All rights reserved 
             <span className="text-neonGreen">{'/>'}</span>
           </div>
           <div className="flex gap-4 uppercase tracking-widest">
