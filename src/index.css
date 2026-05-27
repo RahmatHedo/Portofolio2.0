@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Inter:wght@300;400;600;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyberBg text-gray-300 font-sans overflow-x-hidden;
+    background-image: 
+      radial-gradient(circle at 50% 50%, rgba(13, 13, 24, 0.5) 0%, #06060c 100%),
+      linear-gradient(rgba(30, 30, 56, 0.15) 1px, transparent 1px), 
+      linear-gradient(90deg, rgba(30, 30, 56, 0.15) 1px, transparent 1px);
+    background-size: 100% 100%, 40px 40px, 40px 40px;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Custom Monospace font fallback */
+  .font-mono {
+    font-family: 'Fira Code', 'Courier New', Courier, monospace;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #06060c;
+  border-left: 1px solid #1e1e38;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e1e38;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff88;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+/* scanline overlay */
+.scanlines {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.25) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.06),
+    rgba(0, 255, 0, 0.02),
+    rgba(0, 0, 255, 0.06)
+  );
+  background-size: 100% 4px, 6px 100%;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* terminal styles */
+.terminal-window {
+  position: relative;
+  background: rgba(13, 13, 24, 0.8);
+  border: 1px solid #1e1e38;
+  backdrop-filter: blur(8px);
+}
+
+.terminal-header {
+  background: rgba(30, 30, 56, 0.4);
+  border-bottom: 1px solid #1e1e38;
+}
+
+/* cyber button aesthetics */
+.cyber-btn {
+  position: relative;
+  background: black;
+  border: 1px solid #1e1e38;
+  color: #fff;
+  transition: all 0.3s ease;
+  clip-path: polygon(0 0, 92% 0, 100% 35%, 100% 100%, 8% 100%, 0 65%);
+}
+
+.cyber-btn:hover {
+  border-color: #00ff88;
+  color: #00ff88;
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.4);
+  text-shadow: 0 0 5px rgba(0, 255, 136, 0.5);
+}
+
+.cyber-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 255, 136, 0.2),
+    transparent
+  );
+  transition: all 0.5s ease;
+}
+
+.cyber-btn:hover::before {
+  left: 100%;
+}
