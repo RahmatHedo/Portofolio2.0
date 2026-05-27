@@ -4,10 +4,10 @@ import { User, Cpu, Shield, Database, Layout } from 'lucide-react';
 const SKILLS = [
   { name: 'React.js', icon: <Layout className="w-4 h-4" /> },
   { name: 'Node.js', icon: <Cpu className="w-4 h-4" /> },
-  { name: 'FastAPI', icon: <Cpu className="w-4 h-4" /> },
+  { name: 'Express Js', icon: <Cpu className="w-4 h-4" /> },
   { name: 'TypeScript', icon: <Layout className="w-4 h-4" /> },
-  { name: 'Python', icon: <Database className="w-4 h-4" /> },
-  { name: 'Flutter & Dart', icon: <Layout className="w-4 h-4" /> },
+  { name: 'MySQL', icon: <Database className="w-4 h-4" /> },
+  { name: 'Github', icon: <Layout className="w-4 h-4" /> },
   { name: 'PostgreSQL', icon: <Database className="w-4 h-4" /> },
   { name: 'Git & Docker', icon: <Shield className="w-4 h-4" /> },
 ];
@@ -48,8 +48,8 @@ export default function About() {
             <div className="flex items-center gap-3 p-3 bg-cyberCard border border-cyberBorder text-gray-400 text-sm font-mono rounded-sm">
               <span className="text-neonCyan">📍</span> South Sumatera, Indonesia
             </div>
-            <a href="mailto:rahmathedo@gmail.com" className="flex items-center gap-3 p-3 bg-cyberCard border border-cyberBorder text-gray-400 text-sm font-mono rounded-sm hover:border-neonGreen hover:text-neonGreen transition-colors">
-              <span className="text-neonGreen">✉</span> rahmathedo@gmail.com
+            <a href="mailto:hedorahmat@gmail.com" className="flex items-center gap-3 p-3 bg-cyberCard border border-cyberBorder text-gray-400 text-sm font-mono rounded-sm hover:border-neonGreen hover:text-neonGreen transition-colors">
+              <span className="text-neonGreen">✉</span> hedorahmat@gmail.com
             </a>
             <a href="https://linkedin.com/in/rahmathedo" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3 bg-cyberCard border border-cyberBorder text-gray-400 text-sm font-mono rounded-sm hover:border-neonPink hover:text-neonPink transition-colors">
               <span className="text-neonPink">🔗</span> linkedin.com/in/rahmathedo

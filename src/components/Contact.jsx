@@ -1,7 +1,19 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Mail, MapPin, Clock, Send } from 'lucide-react';
 
 export default function Contact() {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    subject: '',
+    message: ''
+  });
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const mailtoLink = `mailto:hedorahmat@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(`From: ${formData.name} (${formData.email})\n\n${formData.message}`)}`;
+    window.location.href = mailtoLink;
+  };
   return (
     <section id="contact" className="py-24 border-t border-cyberBorder relative overflow-hidden bg-cyberBg">
       <div className="absolute inset-0 pointer-events-none opacity-5">
@@ -39,6 +51,8 @@ export default function Contact() {
                   </label>
                   <input 
                     type="text" 
+                    value={formData.name}
+                    onChange={(e) => setFormData({...formData, name: e.target.value})}
                     placeholder="Enter your identifier..." 
                     className="w-full bg-cyberCard border border-cyberBorder text-white px-4 py-3 rounded-sm focus:outline-none focus:border-neonGreen focus:shadow-[0_0_10px_rgba(0,255,136,0.2)] transition-all font-mono text-sm placeholder-cyberMuted/50"
                   />
@@ -49,6 +63,8 @@ export default function Contact() {
                   </label>
                   <input 
                     type="email" 
+                    value={formData.email}
+                    onChange={(e) => setFormData({...formData, email: e.target.value})}
                     placeholder="your.email@domain.net" 
                     className="w-full bg-cyberCard border border-cyberBorder text-white px-4 py-3 rounded-sm focus:outline-none focus:border-neonGreen focus:shadow-[0_0_10px_rgba(0,255,136,0.2)] transition-all font-mono text-sm placeholder-cyberMuted/50"
                   />
@@ -61,6 +77,8 @@ export default function Contact() {
                 </label>
                 <input 
                   type="text" 
+                  value={formData.subject}
+                  onChange={(e) => setFormData({...formData, subject: e.target.value})}
                   placeholder="Message topic..." 
                   className="w-full bg-cyberCard border border-cyberBorder text-white px-4 py-3 rounded-sm focus:outline-none focus:border-neonGreen focus:shadow-[0_0_10px_rgba(0,255,136,0.2)] transition-all font-mono text-sm placeholder-cyberMuted/50"
                 />
@@ -72,6 +90,8 @@ export default function Contact() {
                 </label>
                 <textarea 
                   rows="5"
+                  value={formData.message}
+                  onChange={(e) => setFormData({...formData, message: e.target.value})}
                   placeholder="Enter your transmission..." 
                   className="w-full bg-cyberCard border border-cyberBorder text-white px-4 py-3 rounded-sm focus:outline-none focus:border-neonGreen focus:shadow-[0_0_10px_rgba(0,255,136,0.2)] transition-all font-mono text-sm placeholder-cyberMuted/50 resize-none"
                 ></textarea>
@@ -79,6 +99,7 @@ export default function Contact() {
 
               <button 
                 type="button" 
+                onClick={handleSubmit}
                 className="inline-flex items-center justify-center gap-2 bg-neonGreen text-black font-bold font-mono text-sm px-6 py-3 rounded-sm hover:bg-white transition-all shadow-[0_0_15px_rgba(0,255,136,0.4)]"
               >
                 <Send className="w-4 h-4" />
@@ -100,7 +121,7 @@ export default function Contact() {
               <Mail className="w-5 h-5 text-neonGreen mt-0.5" />
               <div>
                 <h4 className="text-xs font-mono font-bold text-neonGreen mb-1">EMAIL</h4>
-                <p className="text-sm text-gray-300">rahmathedo@gmail.com</p>
+                <p className="text-sm text-gray-300">hedorahmat@gmail.com</p>
               </div>
             </div>
 

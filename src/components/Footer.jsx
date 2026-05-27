@@ -1,5 +1,6 @@
 import React from 'react';
-import { Github, Linkedin, Instagram, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, InstagramIcon } from './Icons';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -49,15 +50,15 @@ export default function Footer() {
             <h4 className="text-neonPink font-bold font-mono uppercase tracking-widest mb-6">CONNECT</h4>
             <div className="flex gap-3">
               <a href="https://github.com/rahmathedo" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
-                <Github className="w-4 h-4" />
+                <GithubIcon className="w-4 h-4" />
               </a>
               <a href="https://linkedin.com/in/rahmathedo" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
-                <Linkedin className="w-4 h-4" />
+                <LinkedinIcon className="w-4 h-4" />
               </a>
               <a href="https://instagram.com/rahmathedo" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
-                <Instagram className="w-4 h-4" />
+                <InstagramIcon className="w-4 h-4" />
               </a>
-              <a href="mailto:rahmathedo@gmail.com" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
+              <a href="mailto:hedorahmat@gmail.com" className="w-10 h-10 rounded-sm bg-cyberCard border border-cyberBorder flex items-center justify-center text-gray-400 hover:text-neonPink hover:border-neonPink transition-all">
                 <Mail className="w-4 h-4" />
               </a>
             </div>
