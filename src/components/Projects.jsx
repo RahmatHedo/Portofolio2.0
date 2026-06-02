@@ -7,25 +7,28 @@ const PROJECT_TEMPLATES = [
     number: 1,
     title: 'SUTRA',
     description: 'Sistem Informasi untuk sertifikasi panen dan manajemen hasil panen yang memastikan kualitas dan proses pelacakan dari kebun hingga ke tangan konsumen secara akurat dan real-time.',
-    tags: ['React.js', 'Node.js', 'MySQL', 'Tailwind'],
-    githubUrl: 'https://github.com/rahmathedo/sutra',
-    liveUrl: '#',
+    tags: ['React.js', 'Node.js', 'PostgreSQL', 'Tailwind', 'Express Js'],
+    githubUrl: 'https://github.com/RahmatHedo/sutra-PPLBO',
+    liveUrl: 'https://sistem-manajemen-agraria.vercel.app/login',
+    imageUrl: '/sutra.png',
   },
   {
     number: 2,
-    title: 'Absen QR Mahasiswa',
-    description: 'Sistem presensi mahasiswa berbasis QR Code dinamis yang meminimalkan kecurangan dan memudahkan dosen dalam memantau kehadiran mahasiswa di kelas.',
-    tags: ['Next.js', 'PostgreSQL', 'Prisma', 'QR Code'],
-    githubUrl: 'https://github.com/rahmathedo/absen-qr',
-    liveUrl: '#',
+    title: 'Veranda Reality',
+    description: 'Perusahaan properti yang berfokus pada penjualan hunian premium. Menyediakan platform eksklusif untuk membantu klien menemukan properti idaman dan investasi masa depan yang menguntungkan.',
+    tags: ['React.js', 'PostgreSQL', 'Prisma', 'QR Code'],
+    githubUrl: 'https://github.com/RahmatHedo/Veranda-reality',
+    liveUrl: 'https://veranda-reality.vercel.app/',
+    imageUrl: '/tes2.png',
   },
   {
     number: 3,
-    title: 'Hair Connect',
+    title: 'Hair Connect (On Progress)',
     description: 'Sistem reservasi dan antrian barber pintar. Membantu pelanggan dalam memesan jadwal dan barber dalam mengatur antrian untuk efisiensi layanan secara optimal.',
-    tags: ['React Native', 'Firebase', 'Express.js', 'Redis'],
-    githubUrl: 'https://github.com/rahmathedo/hair-connect',
+    tags: ['React Native', 'PostgreSQL', 'Express.js', 'Redis', 'Midtrans', 'Qr Code'],
+    githubUrl: 'https://github.com/RahmatHedo/Hair-Connect',
     liveUrl: '#',
+    imageUrl: '/tes3.png',
   }
 ];
 
@@ -63,6 +66,7 @@ export default function Projects() {
               tags={project.tags}
               githubUrl={project.githubUrl}
               liveUrl={project.liveUrl}
+              imageUrl={project.imageUrl}
             />
           ))}
         </div>

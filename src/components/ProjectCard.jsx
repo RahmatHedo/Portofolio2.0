@@ -63,7 +63,7 @@ export default function ProjectCard({ number, title, description, tags, githubUr
         {/* Image Placeholder */}
         <div className="relative h-48 w-full border-b border-cyberBorder overflow-hidden bg-cyberBg">
           <img 
-            src={imageUrl || `https://via.placeholder.com/600x400/111116/00ff88?text=PROJECT+0${number}+IMAGE`}
+            src={imageUrl}
             alt={title}
             className="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
           />

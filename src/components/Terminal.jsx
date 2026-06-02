@@ -68,7 +68,7 @@ export default function Terminal() {
         break;
       case 'projects':
         newLogs.push({ 
-          text: '1. TeleOTIVA - Cervicography AI Screening Mobile App\n2. FazScan - OSINT Web Vulnerability Scanner\n3. Secure DotEnv - Dart Environment Key Encryption AES', 
+          text: '1. SUTRA - Sistem Informasi dan Manajemen Agraria\n2. Veranda Reality - Perusahaan Penjualan Properti Eksklusif\n3. Hair Connect (On Progress) - Sistem Reservasi Barber', 
           type: 'info' 
         });
         break;
