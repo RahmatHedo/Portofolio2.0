@@ -6,7 +6,7 @@ const PROJECT_TEMPLATES = [
   {
     number: 1,
     title: 'SUTRA',
-    description: 'Sistem Informasi untuk sertifikasi panen dan manajemen hasil panen yang memastikan kualitas dan proses pelacakan dari kebun hingga ke tangan konsumen secara akurat dan real-time.',
+    description: 'Sistem Informasi untuk sertifikasi panen dan manajemen hasil panen yang memastikan kualitas dan proses pelacakan dari kebun hingga laporan produksi secara akurat dan real-time.',
     tags: ['React.js', 'Node.js', 'PostgreSQL', 'Tailwind', 'Express Js'],
     githubUrl: 'https://github.com/RahmatHedo/sutra-PPLBO',
     liveUrl: 'https://sistem-manajemen-agraria.vercel.app/login',
